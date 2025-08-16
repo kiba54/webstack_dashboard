@@ -1,0 +1,169 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+   background-color:  #e8eaf5; 
+}
+
+
+.navbar.scrolled {
+    background-color: white !important;
+    transition: background-color 0.3s ease;
+  }
+  
+  .navbar.scrolled .nav-link,
+  .navbar.scrolled .navbar-brand,
+  .navbar.scrolled i {
+    color: #010963 !important; 
+  }
+  
+  .navbar{
+    background-color: rgba(1, 9, 99, 0.2);
+     text-transform: none;
+      position: fixed;
+       z-index: 1000;
+        width: 100%;
+        transition: background-color 0.3s ease;
+  }
+
+.btn-login {
+    border: 2px solid #0015ff;
+    color:  #0015ff;
+    background-color: transparent;
+    padding: 6px 16px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-login i {
+    margin-right: 8px;
+  }
+  
+  .btn-login:hover {
+    background-color: #010963;
+    color: #e8eaf5;
+  }
+  
+  .btn-signup {
+    background-color: #e8eaf5;
+    color: #010963;
+    padding: 6px 16px;
+    border: none;
+    border-radius: 20px;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-signup i {
+    margin-right: 8px;
+  }
+  
+  .btn-signup:hover {
+    background-color: #e6c200;
+    color: white;
+  }
+
+
+/* Colors */
+:root {
+    --deep-blue: #010963;
+    --light-bg: #e8eaf5;
+}
+
+/* Section styling */
+.contact-section {
+    background-color: var(--light-bg);
+}
+
+/* Form input */
+.contact-input {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    transition: border 0.3s ease;
+}
+
+.contact-input:focus {
+    border-color: var(--deep-blue);
+    box-shadow: 0 0 0 0.25rem rgba(1, 9, 99, 0.25);
+}
+
+/* Submit button */
+.contact-btn {
+    background-color: var(--deep-blue);
+    border: none;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+}
+
+.contact-btn:hover {
+    background-color: #00074a;
+}
+
+/* Contact Info Cards */
+.contact-info-card {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(1, 9, 99, 0.1);
+}
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    background-color: var(--deep-blue);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 1.25rem;
+}
+
+.contact-hero {
+    height: 60vh;
+    background: linear-gradient(rgba(1, 9, 99, 0.75), rgba(1, 9, 99, 0.75)),
+    url('../img/contact\ \(2\).jpg') center center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+
+  .footer-bg {
+    background-color: #010963;
+}
+
+.footer-card {
+    background-color: #e6c200;
+    color: #010963;
+}
+
+.footer-card input,
+.footer-card button {
+    border-radius: 0.5rem;
+}
+
+.text-underline-hover:hover {
+    text-decoration: underline;
+    color: #e8eaf5 !important;
+    transition: all 0.3s ease;
+}
+
+.footer-link i {
+    transition: transform 0.3s ease;
+}
+.footer-link:hover i {
+    transform: translateX(5px);
+}

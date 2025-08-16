@@ -1,0 +1,36 @@
+:root {
+    --primary-color: #010963;
+    --light-bg: #e8eaf5;
+  }
+
+  body,.login-page {
+    height: 100vh;
+    color: #e8eaf5;
+    margin: 0;
+    background: linear-gradient(to bottom right, #010963, #e8eaf5);
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  
+  .login-page {
+    height: 100vh;
+    background-color: var(--light-bg);
+  }
+  
+  .login-card {
+    background:transparent;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .btn {
+    background-color: var(--primary-color);
+  }
+  
+  .btn:hover {
+    background-color: #00064d;
+  }
+  

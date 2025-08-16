@@ -1,0 +1,168 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+   background-color:  #e8eaf5; 
+}
+
+
+.navbar.scrolled {
+    background-color: white !important;
+    transition: background-color 0.3s ease;
+  }
+  
+  .navbar.scrolled .nav-link,
+  .navbar.scrolled .navbar-brand,
+  .navbar.scrolled i {
+    color: #010963 !important; 
+  }
+  
+  .navbar{
+    background-color: rgba(1, 9, 99, 0.2);
+     text-transform: none;
+      position: fixed;
+       z-index: 1000;
+        width: 100%;
+        transition: background-color 0.3s ease;
+  }
+
+.btn-login {
+    border: 2px solid #0015ff;
+    color:  #0015ff;
+    background-color: transparent;
+    padding: 6px 16px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-login i {
+    margin-right: 8px;
+  }
+  
+  .btn-login:hover {
+    background-color: #010963;
+    color: #e8eaf5;
+  }
+  
+  .btn-signup {
+    background-color: #e8eaf5;
+    color: #010963;
+    padding: 6px 16px;
+    border: none;
+    border-radius: 20px;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-signup i {
+    margin-right: 8px;
+  }
+  
+  .btn-signup:hover {
+    background-color: #e6c200;
+    color: white;
+  }
+
+  p {
+    margin-bottom: 12px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+}
+
+.myli {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.bg-header {
+    background: linear-gradient(rgba(1, 9, 99, 0.7), rgba(1, 9, 99, 0.7)), 
+                url('../img/digital-skills-training-1687268820.png') 
+                center center no-repeat;
+    background-size: cover;
+}
+
+.section-title {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 30px;
+    animation: fadeInUp 1s ease-in-out;
+}
+
+hr {
+    border-top: 2px solid #010963;
+    width: 50%;
+    margin: 20px auto;
+}
+
+.program-box {
+    background-color: #ffffff;
+    border-left: 5px solid #010963;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    padding: 30px;
+    margin-bottom: 30px;
+    animation: fadeIn 2s ease;
+    transition: all 0.3s ease;
+}
+
+.program-box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+@keyframes fadeInUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+    
+  .footer-bg {
+    background-color: #010963;
+}
+
+.footer-card {
+    background-color: #e6c200;
+    color: #010963;
+}
+
+.footer-card input,
+.footer-card button {
+    border-radius: 0.5rem;
+}
+
+.text-underline-hover:hover {
+    text-decoration: underline;
+    color: #e8eaf5 !important;
+    transition: all 0.3s ease;
+}
+
+.footer-link i {
+    transition: transform 0.3s ease;
+}
+.footer-link:hover i {
+    transform: translateX(5px);
+}

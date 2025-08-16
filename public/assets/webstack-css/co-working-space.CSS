@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+   background-color:  #e8eaf5; 
+}
+
+
+.navbar.scrolled {
+    background-color: white !important;
+    transition: background-color 0.3s ease;
+  }
+  
+  .navbar.scrolled .nav-link,
+  .navbar.scrolled .navbar-brand,
+  .navbar.scrolled i {
+    color: #010963 !important; 
+  }
+  
+  .navbar{
+    background-color: rgba(1, 9, 99, 0.2);
+     text-transform: none;
+      position: fixed;
+       z-index: 1000;
+        width: 100%;
+        transition: background-color 0.3s ease;
+  }
+
+.btn-login {
+    border: 2px solid #0015ff;
+    color:  #0015ff;
+    background-color: transparent;
+    padding: 6px 16px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-login i {
+    margin-right: 8px;
+  }
+  
+  .btn-login:hover {
+    background-color: #010963;
+    color: #e8eaf5;
+  }
+  
+  .btn-signup {
+    background-color: #e8eaf5;
+    color: #010963;
+    padding: 6px 16px;
+    border: none;
+    border-radius: 20px;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-signup i {
+    margin-right: 8px;
+  }
+  
+  .btn-signup:hover {
+    background-color: #e6c200;
+    color: white;
+  }
+
+
+  /* Hero Section */
+.hero-section {
+    background-color: #010963;
+    height: 60vh;
+    padding-top: 100px;
+    background-image: url('../img/coworking-spacewebstack\ \(1\).jpg'); /* Optional */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+  }
+  .hero-section::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(1, 9, 99, 0.7);
+    z-index: 1;
+  }
+  .hero-section .container {
+    position: relative;
+    z-index: 2;
+  }
+  
+  /* Co-Working Section */
+  .coworking-section {
+    background-color: #e8eaf5;
+    color: #010963;
+  }
+  
+  .coworking-section h2 {
+    color: #010963;
+  }
+  
+  .coworking-section ul li {
+    margin-bottom: 12px;
+  }
+  
+  .coworking-section .btn-primary {
+    background-color: #010963;
+    border-color: #010963;
+  }
+  
+  .coworking-section .btn-primary:hover {
+    background-color: #020f80;
+    border-color: #020f80;
+  }
+  
+  .footer-bg {
+    background-color: #010963;
+}
+
+
+.footer-card {
+    background-color: #e6c200;
+    color: #010963;
+}
+
+.footer-card input,
+.footer-card button {
+    border-radius: 0.5rem;
+}
+
+.text-underline-hover:hover {
+    text-decoration: underline;
+    color: #e8eaf5 !important;
+    transition: all 0.3s ease;
+}
+
+.footer-link i {
+    transition: transform 0.3s ease;
+}
+.footer-link:hover i {
+    transform: translateX(5px);
+}

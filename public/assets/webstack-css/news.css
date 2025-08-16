@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+   background-color:  #e8eaf5; 
+}
+
+
+.navbar.scrolled {
+    background-color: white !important;
+    transition: background-color 0.3s ease;
+  }
+  
+  .navbar.scrolled .nav-link,
+  .navbar.scrolled .navbar-brand,
+  .navbar.scrolled i {
+    color: #010963 !important; 
+  }
+  
+  .navbar{
+    background-color: rgba(1, 9, 99, 0.2);
+     text-transform: none;
+      position: fixed;
+       z-index: 1000;
+        width: 100%;
+        transition: background-color 0.3s ease;
+  }
+
+.btn-login {
+    border: 2px solid #0015ff;
+    color:  #0015ff;
+    background-color: transparent;
+    padding: 6px 16px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-login i {
+    margin-right: 8px;
+  }
+  
+  .btn-login:hover {
+    background-color: #010963;
+    color: #e8eaf5;
+  }
+  
+  .btn-signup {
+    background-color: #e8eaf5;
+    color: #010963;
+    padding: 6px 16px;
+    border: none;
+    border-radius: 20px;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-signup i {
+    margin-right: 8px;
+  }
+  
+  .btn-signup:hover {
+    background-color: #e6c200;
+    color: white;
+  }
+
+/* Hero Section Background */
+.bg-header {
+  background: linear-gradient(rgba(1, 9, 99, 0.75), rgba(1, 9, 99, 0.75)),
+              url('../img/contact\ \(1\).jpg') center center no-repeat;
+  background-size: cover;
+  min-height: 300px;
+  color: #fff;
+}
+
+.card-title {
+  color: #010963;
+}
+
+.badge.bg-primary {
+  background-color: #010963 !important;
+}
+
+.btn-outline-primary {
+  border-color: #010963;
+  color: #010963;
+}
+.btn-outline-primary:hover {
+  background-color: #010963;
+  color: #fff;
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+}
+
+
+.footer-bg {
+    background-color: #010963;
+}
+
+.footer-card {
+    background-color: #e6c200;
+    color: #010963;
+}
+
+.footer-card input,
+.footer-card button {
+    border-radius: 0.5rem;
+}
+
+.text-underline-hover:hover {
+    text-decoration: underline;
+    color: #e8eaf5 !important;
+    transition: all 0.3s ease;
+}
+
+.footer-link i {
+    transition: transform 0.3s ease;
+}
+.footer-link:hover i {
+    transform: translateX(5px);
+}

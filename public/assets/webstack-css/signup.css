@@ -1,0 +1,36 @@
+:root {
+    --primary-color: #010963;
+    --light-bg: #e8eaf5;
+  }
+  
+  /* Gradient background */
+  body, .signup-container {
+    color: #e8eaf5;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(to bottom right, var(--primary-color), var(--light-bg));
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .signup-card {
+    background: transparent;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 450px;
+    margin-bottom: 5rem;
+    margin-top: 5rem;
+    
+  }
+  
+  /* Button styling */
+  .btn {
+    background-color: var(--primary-color);
+    transition: 0.3s;
+  }
+  
+  .btn:hover {
+    background-color: #00084d;
+  }
+  

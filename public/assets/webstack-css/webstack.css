@@ -1,0 +1,321 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+   background-color:  #e8eaf5; 
+}
+
+
+.navbar.scrolled {
+    background-color: white !important;
+    transition: background-color 0.3s ease;
+  }
+  
+  .navbar.scrolled .nav-link,
+  .navbar.scrolled .navbar-brand,
+  .navbar.scrolled i {
+    color: #010963 !important; 
+  }
+  
+  .navbar{
+    background-color: rgba(1, 9, 99, 0.2);
+     text-transform: none;
+      position: fixed;
+       z-index: 1000;
+        width: 100%;
+        transition: background-color 0.3s ease;
+  }
+
+.btn-login {
+    border: 2px solid #0015ff;
+    color:  #0015ff;
+    background-color: transparent;
+    padding: 6px 16px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-login i {
+    margin-right: 8px;
+  }
+  
+  .btn-login:hover {
+    background-color: #010963;
+    color: #e8eaf5;
+  }
+  
+  .btn-signup {
+    background-color: #e8eaf5;
+    color: #010963;
+    padding: 6px 16px;
+    border: none;
+    border-radius: 20px;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-signup i {
+    margin-right: 8px;
+  }
+  
+  .btn-signup:hover {
+    background-color: #e6c200;
+    color: white;
+  }
+
+  .carousel-caption {
+    background: rgba(0, 0, 0, 0.2); 
+    border-radius: 10px;
+  }
+  
+  .carousel-item img {
+    height: 100vh;
+    object-fit: cover;
+  }
+
+
+  .stat-card {
+    background-color: #010963;
+    border-radius: 15px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(1, 9, 99, 0.3);
+    transition: all 0.3s ease-in-out;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.stat-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(1, 9, 99, 0.4);
+}
+
+.stat-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h5 {
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+h2 {
+    font-weight: bold;
+    font-size: 2.2rem;
+}
+
+[data-toggle="counter-up"] {
+    transition: 0.4s ease-in-out;
+}
+
+.news-snippet-section {
+    margin-top: 20px;
+    padding: 30px 10px;
+    background-color: #010963;
+}
+
+.news-snippet-item {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 8px;
+    overflow: hidden;
+    height: 200px;
+    position: relative;
+}
+
+.news-snippet-item-overlay {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 12px;
+    color: #e8eaf5;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.btn-light {
+    background-color: #e8eaf5;
+    color: #010963;
+    border: none;
+    padding: 4px 8px;
+    font-size: 12px;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 4px;
+}
+
+.btn-light:hover {
+    background-color: #010963;
+    color: #e8eaf5;
+}
+
+.news-snippet-item-overlay small {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.news-snippet-item-overlay strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.card-custom {
+    background: #e8eaf5;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.card-custom:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+.card-header-custom {
+    background-color: #010963;
+    color: white;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.icon-style {
+    font-size: 2.5rem;
+    color: #010963;
+}
+.bg-dark-blue {
+    background-color: #010963;
+}
+
+.custom-involve-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    padding: 20px;
+    background-color: #e8eaf5;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 600;
+    color: #010963;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+}
+
+.custom-involve-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    background-color: #ffffff;
+    color: #010963;
+}
+
+.custom-involve-card:focus,
+.custom-involve-card:active {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(1, 9, 99, 0.3);
+}
+
+.service-box {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 8px rgba(1, 9, 99, 0.1);
+    animation-delay: var(--delay);
+}
+
+.service-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(1, 9, 99, 0.2);
+}
+
+.service-box .icon {
+    background-color: #010963;
+    color: #fff;
+    font-size: 2rem;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+
+.btn-circle {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-card {
+    background-color: #010963;
+    border-radius: 1rem;
+    padding: 2rem;
+    text-align: center;
+    height: 100%;}
+
+    .blog-item:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 0 25px rgba(1, 9, 99, 0.2);
+      }
+      
+      .blog-item h4 a,
+      .blog-item a.text-uppercase {
+        text-decoration: none;
+        color: #010963;
+        transition: color 0.3s;
+      }
+      
+      .blog-item h4 a:hover,
+      .blog-item a.text-uppercase:hover {
+        color: #003399;
+      }
+     
+      .footer-bg {
+        background-color: #010963;
+    }
+    
+    .footer-card {
+        background-color: #e6c200;
+        color: #010963;
+    }
+    
+    .footer-card input,
+    .footer-card button {
+        border-radius: 0.5rem;
+    }
+    
+    .text-underline-hover:hover {
+        text-decoration: underline;
+        color: #e8eaf5 !important;
+        transition: all 0.3s ease;
+    }
+    
+    .footer-link i {
+        transition: transform 0.3s ease;
+    }
+    .footer-link:hover i {
+        transform: translateX(5px);
+    }
+    
